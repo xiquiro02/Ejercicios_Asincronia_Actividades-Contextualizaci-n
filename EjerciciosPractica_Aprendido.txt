@@ -1,0 +1,46 @@
+============================================================================================================
+A. Clasifica cinco actividades cotidianas según sean sincrónicas o asincrónicas.
+----- Sincrónica -----
+1. Dormir - Miestra duermes no puedes realizar actividades consciente. 
+2. Cepillarme los dientes - Se necesita atención y no puedes realizar otras tareas al mismo tiempo.
+3. Leer un libro - Se requiere concentración.
+----- Asincrónica -----
+4. Lavar la ropa - La lavadora trabaja sola mientras realizas otras actividades.
+5. Escuchar música - Se puede escuchar música mientras haces otras actividades. 
+============================================================================================================
+B. Describe un ejemplo personal de código bloqueante aplicado a la vida diaria.
+Un ejemplo de código bloqueante en la vida diaria ocurre cuando estás trabajando frente al PC y se va 
+la luz. En ese momento no puedes continuar con ninguna de las actividades que estabas realizando en el PC,
+por lo que todo se detiene hasta que la energía regrese.
+============================================================================================================
+C. Explica, con tus palabras, cómo el event loop evita que tu ejemplo del punto 2 genere un bloqueo total.
+Siguiendo el ejemplo anterior, el event loop se puede comparar con el uso de paneles solares o 
+baterías de respaldo. Cuando se va la luz, estas fuentes alternativas permiten que el sistema continúe 
+funcionando, evitando que todo se detenga por completo.
+De forma similar, el event loop se encarga de administrar las tareas que toman tiempo, 
+permitiendo que JavaScript siga ejecutando otras instrucciones sin bloquear el hilo principal.
+============================================================================================================
+D. Crea un ejemplo cotidiano que represente un callback.
+Un ejemplo seria, le dices a tu mamá: "Mamá cuando termien la lavadora, avísame."
+- Lavar la ropa: es la tarea principal.
+- Avisarte : es el callback que se ejecuta cuando la tarea principal finaliza.
+============================================================================================================
+E. Crea un ejemplo cotidiano que represente una promesa.
+Hacer un pedido de pizza o hamburguesa a domicilio. En ese momento no tienes la comida, 
+pero tienes la seguridad de que llegará. EL restaurante te da la palabra de que llega el pedido o 
+puede ocurrir un problema (tráfico, clima etc..). Mientras esperas puedes ver una serie, leer, 
+escuchar música, hacer aseo etc, note quedas esperando en la puerta a que llegue el pedido.
+- El epdido es: La promesa.
+- LLega es: resolve.
+- Tráfico o clima es: reject. 
+============================================================================================================
+F. Explica un ejemplo cotidiano que represente “esperar con intención”, similar a Async/Await.
+Un ejemplo cotidiano que representa el uso de Async/Await es la descarga de un archivo importante.
+La persona decide esperar a que la descarga finalice antes de abrir el archivo, 
+ya que necesita ese resultado específico para continuar. Sin embargo, mientras espera, 
+el sistema y otras actividades siguen funcionando con normalidad, 
+lo que refleja cómo await permite esperar una promesa sin bloquear el funcionamiento general.
+
+Async/Await permite esperar un resultado específico de forma clara, 
+sin detener la ejecución del resto del sistema.
+============================================================================================================
